@@ -13,7 +13,7 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-<p><picture><source media="(max-width: 600px)" srcset="assets/hero-mobile.svg"><img src="assets/hero.svg" width="846" alt="Probe. Break. Strengthen. I’m Pearlyn. I test how software and AI agents can be attacked, and build tools to defend them."></picture></p>
+<!-- <p><picture><source media="(max-width: 600px)" srcset="assets/hero-mobile.svg"><img src="assets/hero.svg" width="846" alt="Probe. Break. Strengthen. I’m Pearlyn. I test how software and AI agents can be attacked, and build tools to defend them."></picture></p>
 
 <p><picture><source media="(max-width: 600px)" srcset="assets/projects-mobile.svg"><img src="assets/projects.svg" width="846" alt="Selected projects"></picture></p>
 
@@ -26,4 +26,4 @@ Here are some ideas to get you started:
 
 <p><a href="https://github.com/aq1608/Atlantis-Lost-Souls"><picture><source media="(max-width: 600px)" srcset="assets/hackathon-mobile.svg"><img src="assets/hackathon.svg" width="846" alt="Hackathon. Kiroween 2026 – Atlantis: Lost Souls, a first-person horror game playable in the browser."></picture></a></p>
 
-<p><a href="mailto:pearlynowyanzhen@gmail.com"><picture><source media="(max-width: 600px)" srcset="assets/contact-mobile.svg"><img src="assets/contact.svg" width="846" alt="Contact: pearlynowyanzhen@gmail.com"></picture></a></p>
+<p><a href="mailto:pearlynowyanzhen@gmail.com"><picture><source media="(max-width: 600px)" srcset="assets/contact-mobile.svg"><img src="assets/contact.svg" width="846" alt="Contact: pearlynowyanzhen@gmail.com"></picture></a></p> -->
